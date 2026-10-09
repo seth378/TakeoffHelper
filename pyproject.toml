@@ -1,0 +1,22 @@
+[project]
+name = "takeoffhelper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "psycopg[binary]>=3.3.6",
+]
+
+[dependency-groups]
+build = [
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+takeoffhelper = "takeoffhelper:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"

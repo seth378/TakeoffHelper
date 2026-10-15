@@ -1,0 +1,1388 @@
+('G:\\.shortcut-targets-by-id\\1KtSLzAIIm2L8j4qOCWBYGeOvenfntvnY\\Estimating & '
+ 'Pre-construction\\01 - '
+ 'Preconstruction\\Templates\\Python\\TakeoffHelper\\build\\TakeoffHelper_0_1\\PYZ-00.pyz',
+ [('__future__',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\__future__.py',
+   'PYMODULE'),
+  ('_aix_support',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_aix_support.py',
+   'PYMODULE'),
+  ('_ast_unparse',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_ast_unparse.py',
+   'PYMODULE'),
+  ('_colorize',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_colorize.py',
+   'PYMODULE'),
+  ('_compat_pickle',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_compat_pickle.py',
+   'PYMODULE'),
+  ('_opcode_metadata',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_opcode_metadata.py',
+   'PYMODULE'),
+  ('_py_abc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_py_abc.py',
+   'PYMODULE'),
+  ('_py_warnings',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_py_warnings.py',
+   'PYMODULE'),
+  ('_pydatetime',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_pydatetime.py',
+   'PYMODULE'),
+  ('_pydecimal',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_pydecimal.py',
+   'PYMODULE'),
+  ('_strptime',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_strptime.py',
+   'PYMODULE'),
+  ('_threading_local',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\_threading_local.py',
+   'PYMODULE'),
+  ('annotationlib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\annotationlib.py',
+   'PYMODULE'),
+  ('argparse',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\argparse.py',
+   'PYMODULE'),
+  ('ast',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ast.py',
+   'PYMODULE'),
+  ('asyncio',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\__init__.py',
+   'PYMODULE'),
+  ('asyncio.base_events',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\base_events.py',
+   'PYMODULE'),
+  ('asyncio.base_futures',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\base_futures.py',
+   'PYMODULE'),
+  ('asyncio.base_subprocess',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\base_subprocess.py',
+   'PYMODULE'),
+  ('asyncio.base_tasks',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\base_tasks.py',
+   'PYMODULE'),
+  ('asyncio.constants',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\constants.py',
+   'PYMODULE'),
+  ('asyncio.coroutines',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\coroutines.py',
+   'PYMODULE'),
+  ('asyncio.events',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\events.py',
+   'PYMODULE'),
+  ('asyncio.exceptions',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\exceptions.py',
+   'PYMODULE'),
+  ('asyncio.format_helpers',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\format_helpers.py',
+   'PYMODULE'),
+  ('asyncio.futures',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\futures.py',
+   'PYMODULE'),
+  ('asyncio.graph',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\graph.py',
+   'PYMODULE'),
+  ('asyncio.locks',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\locks.py',
+   'PYMODULE'),
+  ('asyncio.log',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\log.py',
+   'PYMODULE'),
+  ('asyncio.mixins',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\mixins.py',
+   'PYMODULE'),
+  ('asyncio.proactor_events',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\proactor_events.py',
+   'PYMODULE'),
+  ('asyncio.protocols',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\protocols.py',
+   'PYMODULE'),
+  ('asyncio.queues',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\queues.py',
+   'PYMODULE'),
+  ('asyncio.runners',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\runners.py',
+   'PYMODULE'),
+  ('asyncio.selector_events',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\selector_events.py',
+   'PYMODULE'),
+  ('asyncio.sslproto',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\sslproto.py',
+   'PYMODULE'),
+  ('asyncio.staggered',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\staggered.py',
+   'PYMODULE'),
+  ('asyncio.streams',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\streams.py',
+   'PYMODULE'),
+  ('asyncio.subprocess',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\subprocess.py',
+   'PYMODULE'),
+  ('asyncio.taskgroups',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\taskgroups.py',
+   'PYMODULE'),
+  ('asyncio.tasks',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\tasks.py',
+   'PYMODULE'),
+  ('asyncio.threads',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\threads.py',
+   'PYMODULE'),
+  ('asyncio.timeouts',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\timeouts.py',
+   'PYMODULE'),
+  ('asyncio.transports',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\transports.py',
+   'PYMODULE'),
+  ('asyncio.trsock',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\trsock.py',
+   'PYMODULE'),
+  ('asyncio.unix_events',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\unix_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_events',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\windows_events.py',
+   'PYMODULE'),
+  ('asyncio.windows_utils',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\asyncio\\windows_utils.py',
+   'PYMODULE'),
+  ('base64',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\base64.py',
+   'PYMODULE'),
+  ('bisect',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\bisect.py',
+   'PYMODULE'),
+  ('bz2',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\bz2.py',
+   'PYMODULE'),
+  ('calendar',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\calendar.py',
+   'PYMODULE'),
+  ('codeop',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\codeop.py',
+   'PYMODULE'),
+  ('compression',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\compression\\__init__.py',
+   'PYMODULE'),
+  ('compression._common',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\compression\\_common\\__init__.py',
+   'PYMODULE'),
+  ('compression._common._streams',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\compression\\_common\\_streams.py',
+   'PYMODULE'),
+  ('compression.zstd',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\compression\\zstd\\__init__.py',
+   'PYMODULE'),
+  ('compression.zstd._zstdfile',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\compression\\zstd\\_zstdfile.py',
+   'PYMODULE'),
+  ('concurrent',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\futures\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.futures._base',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\futures\\_base.py',
+   'PYMODULE'),
+  ('concurrent.futures.interpreter',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\futures\\interpreter.py',
+   'PYMODULE'),
+  ('concurrent.futures.process',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\futures\\process.py',
+   'PYMODULE'),
+  ('concurrent.futures.thread',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\futures\\thread.py',
+   'PYMODULE'),
+  ('concurrent.interpreters',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\interpreters\\__init__.py',
+   'PYMODULE'),
+  ('concurrent.interpreters._crossinterp',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\interpreters\\_crossinterp.py',
+   'PYMODULE'),
+  ('concurrent.interpreters._queues',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\concurrent\\interpreters\\_queues.py',
+   'PYMODULE'),
+  ('contextlib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\contextlib.py',
+   'PYMODULE'),
+  ('contextvars',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\contextvars.py',
+   'PYMODULE'),
+  ('copy',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\copy.py',
+   'PYMODULE'),
+  ('csv',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\csv.py',
+   'PYMODULE'),
+  ('ctypes',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\__init__.py',
+   'PYMODULE'),
+  ('ctypes._aix',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\_aix.py',
+   'PYMODULE'),
+  ('ctypes._endian',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\_endian.py',
+   'PYMODULE'),
+  ('ctypes._layout',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\_layout.py',
+   'PYMODULE'),
+  ('ctypes.macholib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\macholib\\__init__.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dyld',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\macholib\\dyld.py',
+   'PYMODULE'),
+  ('ctypes.macholib.dylib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\macholib\\dylib.py',
+   'PYMODULE'),
+  ('ctypes.macholib.framework',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\macholib\\framework.py',
+   'PYMODULE'),
+  ('ctypes.util',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\util.py',
+   'PYMODULE'),
+  ('ctypes.wintypes',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ctypes\\wintypes.py',
+   'PYMODULE'),
+  ('dataclasses',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\dataclasses.py',
+   'PYMODULE'),
+  ('datetime',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\datetime.py',
+   'PYMODULE'),
+  ('decimal',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\decimal.py',
+   'PYMODULE'),
+  ('difflib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\difflib.py',
+   'PYMODULE'),
+  ('dis',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\dis.py',
+   'PYMODULE'),
+  ('email',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\__init__.py',
+   'PYMODULE'),
+  ('email._encoded_words',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\_encoded_words.py',
+   'PYMODULE'),
+  ('email._header_value_parser',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\_header_value_parser.py',
+   'PYMODULE'),
+  ('email._parseaddr',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\_parseaddr.py',
+   'PYMODULE'),
+  ('email._policybase',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\_policybase.py',
+   'PYMODULE'),
+  ('email.base64mime',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\base64mime.py',
+   'PYMODULE'),
+  ('email.charset',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\charset.py',
+   'PYMODULE'),
+  ('email.contentmanager',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\contentmanager.py',
+   'PYMODULE'),
+  ('email.encoders',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\encoders.py',
+   'PYMODULE'),
+  ('email.errors',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\errors.py',
+   'PYMODULE'),
+  ('email.feedparser',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\feedparser.py',
+   'PYMODULE'),
+  ('email.generator',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\generator.py',
+   'PYMODULE'),
+  ('email.header',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\header.py',
+   'PYMODULE'),
+  ('email.headerregistry',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\headerregistry.py',
+   'PYMODULE'),
+  ('email.iterators',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\iterators.py',
+   'PYMODULE'),
+  ('email.message',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\message.py',
+   'PYMODULE'),
+  ('email.parser',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\parser.py',
+   'PYMODULE'),
+  ('email.policy',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\policy.py',
+   'PYMODULE'),
+  ('email.quoprimime',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\quoprimime.py',
+   'PYMODULE'),
+  ('email.utils',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\email\\utils.py',
+   'PYMODULE'),
+  ('fnmatch',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\fnmatch.py',
+   'PYMODULE'),
+  ('fractions',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\fractions.py',
+   'PYMODULE'),
+  ('ftplib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ftplib.py',
+   'PYMODULE'),
+  ('getopt',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\getopt.py',
+   'PYMODULE'),
+  ('gettext',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\gettext.py',
+   'PYMODULE'),
+  ('glob',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\glob.py',
+   'PYMODULE'),
+  ('gzip',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\gzip.py',
+   'PYMODULE'),
+  ('hashlib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\hashlib.py',
+   'PYMODULE'),
+  ('hmac',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\hmac.py',
+   'PYMODULE'),
+  ('http',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\http\\__init__.py',
+   'PYMODULE'),
+  ('http.client',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\http\\client.py',
+   'PYMODULE'),
+  ('http.cookiejar',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\http\\cookiejar.py',
+   'PYMODULE'),
+  ('import_job',
+   'g:\\.shortcut-targets-by-id\\1KtSLzAIIm2L8j4qOCWBYGeOvenfntvnY\\Estimating '
+   '& Pre-construction\\01 - '
+   'Preconstruction\\Templates\\Python\\TakeoffHelper\\import_job.py',
+   'PYMODULE'),
+  ('import_materials_master',
+   'g:\\.shortcut-targets-by-id\\1KtSLzAIIm2L8j4qOCWBYGeOvenfntvnY\\Estimating '
+   '& Pre-construction\\01 - '
+   'Preconstruction\\Templates\\Python\\TakeoffHelper\\import_materials_master.py',
+   'PYMODULE'),
+  ('importlib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\__init__.py',
+   'PYMODULE'),
+  ('importlib._abc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\_abc.py',
+   'PYMODULE'),
+  ('importlib._bootstrap',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\_bootstrap.py',
+   'PYMODULE'),
+  ('importlib._bootstrap_external',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\_bootstrap_external.py',
+   'PYMODULE'),
+  ('importlib.abc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\abc.py',
+   'PYMODULE'),
+  ('importlib.machinery',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\machinery.py',
+   'PYMODULE'),
+  ('importlib.metadata',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\metadata\\__init__.py',
+   'PYMODULE'),
+  ('importlib.metadata._adapters',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\metadata\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.metadata._collections',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\metadata\\_collections.py',
+   'PYMODULE'),
+  ('importlib.metadata._functools',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\metadata\\_functools.py',
+   'PYMODULE'),
+  ('importlib.metadata._itertools',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\metadata\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.metadata._meta',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\metadata\\_meta.py',
+   'PYMODULE'),
+  ('importlib.metadata._text',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\metadata\\_text.py',
+   'PYMODULE'),
+  ('importlib.readers',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\readers.py',
+   'PYMODULE'),
+  ('importlib.resources',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\resources\\__init__.py',
+   'PYMODULE'),
+  ('importlib.resources._adapters',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\resources\\_adapters.py',
+   'PYMODULE'),
+  ('importlib.resources._common',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\resources\\_common.py',
+   'PYMODULE'),
+  ('importlib.resources._functional',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\resources\\_functional.py',
+   'PYMODULE'),
+  ('importlib.resources._itertools',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\resources\\_itertools.py',
+   'PYMODULE'),
+  ('importlib.resources.abc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\resources\\abc.py',
+   'PYMODULE'),
+  ('importlib.resources.readers',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\resources\\readers.py',
+   'PYMODULE'),
+  ('importlib.util',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\importlib\\util.py',
+   'PYMODULE'),
+  ('inspect',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\inspect.py',
+   'PYMODULE'),
+  ('ipaddress',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ipaddress.py',
+   'PYMODULE'),
+  ('job_calculations',
+   'g:\\.shortcut-targets-by-id\\1KtSLzAIIm2L8j4qOCWBYGeOvenfntvnY\\Estimating '
+   '& Pre-construction\\01 - '
+   'Preconstruction\\Templates\\Python\\TakeoffHelper\\job_calculations.py',
+   'PYMODULE'),
+  ('json',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\json\\__init__.py',
+   'PYMODULE'),
+  ('json.decoder',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\json\\decoder.py',
+   'PYMODULE'),
+  ('json.encoder',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\json\\encoder.py',
+   'PYMODULE'),
+  ('json.scanner',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\json\\scanner.py',
+   'PYMODULE'),
+  ('logging',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\logging\\__init__.py',
+   'PYMODULE'),
+  ('lzma',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\lzma.py',
+   'PYMODULE'),
+  ('materials_master_gui',
+   'g:\\.shortcut-targets-by-id\\1KtSLzAIIm2L8j4qOCWBYGeOvenfntvnY\\Estimating '
+   '& Pre-construction\\01 - '
+   'Preconstruction\\Templates\\Python\\TakeoffHelper\\materials_master_gui.py',
+   'PYMODULE'),
+  ('mimetypes',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\mimetypes.py',
+   'PYMODULE'),
+  ('multiprocessing',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.connection',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.context',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\context.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\dummy\\__init__.py',
+   'PYMODULE'),
+  ('multiprocessing.dummy.connection',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\dummy\\connection.py',
+   'PYMODULE'),
+  ('multiprocessing.forkserver',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.heap',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\heap.py',
+   'PYMODULE'),
+  ('multiprocessing.managers',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\managers.py',
+   'PYMODULE'),
+  ('multiprocessing.pool',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\pool.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_fork',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\popen_fork.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_forkserver',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\popen_forkserver.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_posix',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\popen_spawn_posix.py',
+   'PYMODULE'),
+  ('multiprocessing.popen_spawn_win32',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\popen_spawn_win32.py',
+   'PYMODULE'),
+  ('multiprocessing.process',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\process.py',
+   'PYMODULE'),
+  ('multiprocessing.queues',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\queues.py',
+   'PYMODULE'),
+  ('multiprocessing.reduction',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\reduction.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_sharer',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\resource_sharer.py',
+   'PYMODULE'),
+  ('multiprocessing.resource_tracker',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\resource_tracker.py',
+   'PYMODULE'),
+  ('multiprocessing.shared_memory',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\shared_memory.py',
+   'PYMODULE'),
+  ('multiprocessing.sharedctypes',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\sharedctypes.py',
+   'PYMODULE'),
+  ('multiprocessing.spawn',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\spawn.py',
+   'PYMODULE'),
+  ('multiprocessing.synchronize',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\synchronize.py',
+   'PYMODULE'),
+  ('multiprocessing.util',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\multiprocessing\\util.py',
+   'PYMODULE'),
+  ('netrc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\netrc.py',
+   'PYMODULE'),
+  ('numbers',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\numbers.py',
+   'PYMODULE'),
+  ('opcode',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\opcode.py',
+   'PYMODULE'),
+  ('pathlib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\__init__.py',
+   'PYMODULE'),
+  ('pathlib._os',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pathlib\\_os.py',
+   'PYMODULE'),
+  ('pickle',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pickle.py',
+   'PYMODULE'),
+  ('pivot_views',
+   'g:\\.shortcut-targets-by-id\\1KtSLzAIIm2L8j4qOCWBYGeOvenfntvnY\\Estimating '
+   '& Pre-construction\\01 - '
+   'Preconstruction\\Templates\\Python\\TakeoffHelper\\pivot_views.py',
+   'PYMODULE'),
+  ('pkgutil',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pkgutil.py',
+   'PYMODULE'),
+  ('platform',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\platform.py',
+   'PYMODULE'),
+  ('pprint',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\pprint.py',
+   'PYMODULE'),
+  ('psycopg',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\__init__.py',
+   'PYMODULE'),
+  ('psycopg._acompat',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_acompat.py',
+   'PYMODULE'),
+  ('psycopg._adapters_map',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_adapters_map.py',
+   'PYMODULE'),
+  ('psycopg._capabilities',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_capabilities.py',
+   'PYMODULE'),
+  ('psycopg._cmodule',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_cmodule.py',
+   'PYMODULE'),
+  ('psycopg._column',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_column.py',
+   'PYMODULE'),
+  ('psycopg._compat',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_compat.py',
+   'PYMODULE'),
+  ('psycopg._connection_base',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_connection_base.py',
+   'PYMODULE'),
+  ('psycopg._connection_info',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_connection_info.py',
+   'PYMODULE'),
+  ('psycopg._conninfo_attempts',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_conninfo_attempts.py',
+   'PYMODULE'),
+  ('psycopg._conninfo_attempts_async',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_conninfo_attempts_async.py',
+   'PYMODULE'),
+  ('psycopg._conninfo_utils',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_conninfo_utils.py',
+   'PYMODULE'),
+  ('psycopg._copy',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_copy.py',
+   'PYMODULE'),
+  ('psycopg._copy_async',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_copy_async.py',
+   'PYMODULE'),
+  ('psycopg._copy_base',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_copy_base.py',
+   'PYMODULE'),
+  ('psycopg._cursor_base',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_cursor_base.py',
+   'PYMODULE'),
+  ('psycopg._encodings',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_encodings.py',
+   'PYMODULE'),
+  ('psycopg._enums',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_enums.py',
+   'PYMODULE'),
+  ('psycopg._oids',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_oids.py',
+   'PYMODULE'),
+  ('psycopg._pipeline',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_pipeline.py',
+   'PYMODULE'),
+  ('psycopg._pipeline_async',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_pipeline_async.py',
+   'PYMODULE'),
+  ('psycopg._pipeline_base',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_pipeline_base.py',
+   'PYMODULE'),
+  ('psycopg._preparing',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_preparing.py',
+   'PYMODULE'),
+  ('psycopg._py_transformer',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_py_transformer.py',
+   'PYMODULE'),
+  ('psycopg._queries',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_queries.py',
+   'PYMODULE'),
+  ('psycopg._server_cursor',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_server_cursor.py',
+   'PYMODULE'),
+  ('psycopg._server_cursor_async',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_server_cursor_async.py',
+   'PYMODULE'),
+  ('psycopg._server_cursor_base',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_server_cursor_base.py',
+   'PYMODULE'),
+  ('psycopg._struct',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_struct.py',
+   'PYMODULE'),
+  ('psycopg._tpc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_tpc.py',
+   'PYMODULE'),
+  ('psycopg._transformer',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_transformer.py',
+   'PYMODULE'),
+  ('psycopg._tstrings',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_tstrings.py',
+   'PYMODULE'),
+  ('psycopg._typeinfo',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_typeinfo.py',
+   'PYMODULE'),
+  ('psycopg._typemod',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_typemod.py',
+   'PYMODULE'),
+  ('psycopg._tz',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_tz.py',
+   'PYMODULE'),
+  ('psycopg._wrappers',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\_wrappers.py',
+   'PYMODULE'),
+  ('psycopg.abc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\abc.py',
+   'PYMODULE'),
+  ('psycopg.adapt',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\adapt.py',
+   'PYMODULE'),
+  ('psycopg.client_cursor',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\client_cursor.py',
+   'PYMODULE'),
+  ('psycopg.connection',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\connection.py',
+   'PYMODULE'),
+  ('psycopg.connection_async',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\connection_async.py',
+   'PYMODULE'),
+  ('psycopg.conninfo',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\conninfo.py',
+   'PYMODULE'),
+  ('psycopg.copy',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\copy.py',
+   'PYMODULE'),
+  ('psycopg.cursor',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\cursor.py',
+   'PYMODULE'),
+  ('psycopg.cursor_async',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\cursor_async.py',
+   'PYMODULE'),
+  ('psycopg.dbapi20',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\dbapi20.py',
+   'PYMODULE'),
+  ('psycopg.errors',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\errors.py',
+   'PYMODULE'),
+  ('psycopg.generators',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\generators.py',
+   'PYMODULE'),
+  ('psycopg.postgres',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\postgres.py',
+   'PYMODULE'),
+  ('psycopg.pq',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\pq\\__init__.py',
+   'PYMODULE'),
+  ('psycopg.pq._enums',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\pq\\_enums.py',
+   'PYMODULE'),
+  ('psycopg.pq._pq_ctypes',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\pq\\_pq_ctypes.py',
+   'PYMODULE'),
+  ('psycopg.pq.abc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\pq\\abc.py',
+   'PYMODULE'),
+  ('psycopg.pq.misc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\pq\\misc.py',
+   'PYMODULE'),
+  ('psycopg.pq.pq_ctypes',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\pq\\pq_ctypes.py',
+   'PYMODULE'),
+  ('psycopg.raw_cursor',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\raw_cursor.py',
+   'PYMODULE'),
+  ('psycopg.rows',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\rows.py',
+   'PYMODULE'),
+  ('psycopg.sql',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\sql.py',
+   'PYMODULE'),
+  ('psycopg.transaction',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\transaction.py',
+   'PYMODULE'),
+  ('psycopg.types',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\__init__.py',
+   'PYMODULE'),
+  ('psycopg.types.array',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\array.py',
+   'PYMODULE'),
+  ('psycopg.types.bool',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\bool.py',
+   'PYMODULE'),
+  ('psycopg.types.composite',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\composite.py',
+   'PYMODULE'),
+  ('psycopg.types.datetime',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\datetime.py',
+   'PYMODULE'),
+  ('psycopg.types.enum',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\enum.py',
+   'PYMODULE'),
+  ('psycopg.types.json',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\json.py',
+   'PYMODULE'),
+  ('psycopg.types.multirange',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\multirange.py',
+   'PYMODULE'),
+  ('psycopg.types.net',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\net.py',
+   'PYMODULE'),
+  ('psycopg.types.none',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\none.py',
+   'PYMODULE'),
+  ('psycopg.types.numeric',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\numeric.py',
+   'PYMODULE'),
+  ('psycopg.types.numpy',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\numpy.py',
+   'PYMODULE'),
+  ('psycopg.types.range',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\range.py',
+   'PYMODULE'),
+  ('psycopg.types.string',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\string.py',
+   'PYMODULE'),
+  ('psycopg.types.uuid',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\types\\uuid.py',
+   'PYMODULE'),
+  ('psycopg.version',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\version.py',
+   'PYMODULE'),
+  ('psycopg.waiting',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg\\waiting.py',
+   'PYMODULE'),
+  ('psycopg_binary',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg_binary\\__init__.py',
+   'PYMODULE'),
+  ('psycopg_binary._uuid',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg_binary\\_uuid.py',
+   'PYMODULE'),
+  ('psycopg_binary.version',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\psycopg_binary\\version.py',
+   'PYMODULE'),
+  ('py_compile',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\py_compile.py',
+   'PYMODULE'),
+  ('queue',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\queue.py',
+   'PYMODULE'),
+  ('quopri',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\quopri.py',
+   'PYMODULE'),
+  ('random',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\random.py',
+   'PYMODULE'),
+  ('runpy',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\runpy.py',
+   'PYMODULE'),
+  ('secrets',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\secrets.py',
+   'PYMODULE'),
+  ('selectors',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\selectors.py',
+   'PYMODULE'),
+  ('shutil',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\shutil.py',
+   'PYMODULE'),
+  ('signal',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\signal.py',
+   'PYMODULE'),
+  ('socket',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\socket.py',
+   'PYMODULE'),
+  ('ssl',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\ssl.py',
+   'PYMODULE'),
+  ('statistics',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\statistics.py',
+   'PYMODULE'),
+  ('string',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\string\\__init__.py',
+   'PYMODULE'),
+  ('string.templatelib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\string\\templatelib.py',
+   'PYMODULE'),
+  ('stringprep',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\stringprep.py',
+   'PYMODULE'),
+  ('subprocess',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\subprocess.py',
+   'PYMODULE'),
+  ('sysconfig',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\sysconfig\\__init__.py',
+   'PYMODULE'),
+  ('tarfile',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tarfile.py',
+   'PYMODULE'),
+  ('tempfile',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tempfile.py',
+   'PYMODULE'),
+  ('textwrap',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\textwrap.py',
+   'PYMODULE'),
+  ('threading',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\threading.py',
+   'PYMODULE'),
+  ('tkinter',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\__init__.py',
+   'PYMODULE'),
+  ('tkinter.commondialog',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\commondialog.py',
+   'PYMODULE'),
+  ('tkinter.constants',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\constants.py',
+   'PYMODULE'),
+  ('tkinter.dialog',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\dialog.py',
+   'PYMODULE'),
+  ('tkinter.filedialog',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\filedialog.py',
+   'PYMODULE'),
+  ('tkinter.messagebox',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\messagebox.py',
+   'PYMODULE'),
+  ('tkinter.simpledialog',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\simpledialog.py',
+   'PYMODULE'),
+  ('tkinter.ttk',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tkinter\\ttk.py',
+   'PYMODULE'),
+  ('token',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\token.py',
+   'PYMODULE'),
+  ('tokenize',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tokenize.py',
+   'PYMODULE'),
+  ('tracemalloc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\tracemalloc.py',
+   'PYMODULE'),
+  ('typing',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\typing.py',
+   'PYMODULE'),
+  ('tzdata',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Africa',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Africa\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.Argentina',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Argentina\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.Indiana',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Indiana\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.Kentucky',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\Kentucky\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.America.North_Dakota',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\America\\North_Dakota\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Antarctica',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Antarctica\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Arctic',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Arctic\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Asia',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Asia\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Atlantic',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Atlantic\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Australia',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Australia\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Brazil',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Brazil\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Canada',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Canada\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Chile',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Chile\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Etc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Etc\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Europe',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Europe\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Indian',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Indian\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Mexico',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Mexico\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.Pacific',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\Pacific\\__init__.py',
+   'PYMODULE'),
+  ('tzdata.zoneinfo.US',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\tzdata\\zoneinfo\\US\\__init__.py',
+   'PYMODULE'),
+  ('urllib',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\urllib\\__init__.py',
+   'PYMODULE'),
+  ('urllib.error',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\urllib\\error.py',
+   'PYMODULE'),
+  ('urllib.parse',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\urllib\\parse.py',
+   'PYMODULE'),
+  ('urllib.request',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\urllib\\request.py',
+   'PYMODULE'),
+  ('urllib.response',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\urllib\\response.py',
+   'PYMODULE'),
+  ('uuid',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\uuid.py',
+   'PYMODULE'),
+  ('xml',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\parsers\\__init__.py',
+   'PYMODULE'),
+  ('xml.parsers.expat',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\parsers\\expat.py',
+   'PYMODULE'),
+  ('xml.sax',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\sax\\__init__.py',
+   'PYMODULE'),
+  ('xml.sax._exceptions',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\sax\\_exceptions.py',
+   'PYMODULE'),
+  ('xml.sax.expatreader',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\sax\\expatreader.py',
+   'PYMODULE'),
+  ('xml.sax.handler',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\sax\\handler.py',
+   'PYMODULE'),
+  ('xml.sax.saxutils',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\sax\\saxutils.py',
+   'PYMODULE'),
+  ('xml.sax.xmlreader',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xml\\sax\\xmlreader.py',
+   'PYMODULE'),
+  ('xmlrpc',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xmlrpc\\__init__.py',
+   'PYMODULE'),
+  ('xmlrpc.client',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\xmlrpc\\client.py',
+   'PYMODULE'),
+  ('zipfile',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zipfile\\__init__.py',
+   'PYMODULE'),
+  ('zipfile._path',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zipfile\\_path\\__init__.py',
+   'PYMODULE'),
+  ('zipfile._path.glob',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zipfile\\_path\\glob.py',
+   'PYMODULE'),
+  ('zipimport',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zipimport.py',
+   'PYMODULE'),
+  ('zoneinfo',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zoneinfo\\__init__.py',
+   'PYMODULE'),
+  ('zoneinfo._common',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zoneinfo\\_common.py',
+   'PYMODULE'),
+  ('zoneinfo._tzpath',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zoneinfo\\_tzpath.py',
+   'PYMODULE'),
+  ('zoneinfo._zoneinfo',
+   'C:\\Users\\Seth '
+   'Trey\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\zoneinfo\\_zoneinfo.py',
+   'PYMODULE')])
